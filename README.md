@@ -4,7 +4,7 @@
 
 ### 关于我
 
-#### 博客: https://kunxing-blog.top
+#### 博客: https://kunxing.site
 
 - 大三在读，持续努力学习中...
 - 喜欢做没人要求但可能有人需要的小工具
